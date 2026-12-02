@@ -53,4 +53,4 @@ if __name__ == "__main__":
     assert sol.containsDuplicate([1, 2, 3, 1]) is True, "Test 1 Failed"
     assert sol.containsDuplicate([1, 2, 3, 4]) is False, "Test 2 Failed"
     assert sol.containsDuplicate([1, 1, 1, 3, 3, 4, 3, 2, 4, 2]) is True, "Test 3 Failed"
-    print("✓ All test cases passed!")
+    print("✓ All test cases passed!- ok rpot")
