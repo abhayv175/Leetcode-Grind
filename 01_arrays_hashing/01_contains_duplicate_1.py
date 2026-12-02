@@ -1,8 +1,28 @@
 """
-Problem:     0217. Contains Duplicate
+Problem:     001. Contains Duplicate
 Difficulty:  Easy
-Link:        https://leetcode.com/problems/contains-duplicate/
-Topic:       Arrays & Hashing
+Link:        https://neetcode.io/problems/duplicate-integer/question
+Topic:       Arrays & Hashing (1 / 9) | NeetCode 150 (#1 / 150)
+Tags:        Array, Hash Table, Sorting
+
+Problem Statement:
+    Given an integer array `nums`, return `true` if any value appears more than once in the array, otherwise return `false`.
+
+    Example 1:
+
+    Input: nums = [1, 2, 3, 3]
+
+    Output: true
+
+    Example 2:
+
+    Input: nums = [1, 2, 3, 4]
+
+    Output: false
+
+    Constraints:
+    * `0 <= nums.length <= 10^5`
+    * `-10^9 <= nums[i] <= 10^9`
 
 Approach:
     1. Brute Force: Compare every pair using nested loops -> O(n^2) Time, O(1) Space.

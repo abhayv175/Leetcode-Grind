@@ -1,0 +1,59 @@
+"""
+Problem:     122. Network Delay Time
+Difficulty:  Medium
+Link:        https://neetcode.io/problems/network-delay-time/question
+Topic:       Advanced Graphs (1 / 6) | NeetCode 150 (#122 / 150)
+Tags:        Depth-First Search, Breadth-First Search, Graph, Heap (Priority Queue), Shortest Path
+
+Problem Statement:
+    You are given a network of `n` directed nodes, labeled from `1` to `n`. You are also given `times`, a list of directed edges where `times[i] = (ui, vi, ti)`.
+
+    * `ui` is the source node (an integer from `1` to `n`)
+    * `vi` is the target node (an integer from `1` to `n`)
+    * `ti` is the time it takes for a signal to travel from the source to the target node (an integer greater than or equal to `0`).
+
+    You are also given an integer `k`, representing the node that we will send a signal from.
+
+    Return the minimum time it takes for all of the `n` nodes to receive the signal. If it is impossible for all the nodes to receive the signal, return `-1` instead.
+
+    Example 1:
+
+    [Image: https://imagedelivery.net/CLfkmk9Wzy8_9HRyug4EVA/ba9b9be8-b888-45d6-627a-e719d1ac4e00/public]
+
+    Input: times = [[1,2,1],[2,3,1],[1,4,4],[3,4,1]], n = 4, k = 1
+
+    Output: 3
+
+    Example 2:
+
+    Input: times = [[1,2,1],[2,3,1]], n = 3, k = 2
+
+    Output: -1
+
+    Constraints:
+    * `1 <= k <= n <= 100`
+    * `1 <= times.length <= 1000`
+
+Approach:
+    TODO: Document your approach here.
+
+Complexity:
+    - Time:  O(?)
+    - Space: O(?)
+"""
+
+from __future__ import annotations
+from typing import List
+
+
+class Solution:
+    def networkDelayTime(self, times: List[List[int]], n: int, k: int) -> int:
+        pass
+
+
+# Local Test Harness
+if __name__ == "__main__":
+    sol = Solution()
+    assert sol.networkDelayTime([[1, 2, 1], [2, 3, 1], [1, 4, 4], [3, 4, 1]], 4, 1) == 3, "Test 1 Failed"
+    assert sol.networkDelayTime([[1, 2, 1], [2, 3, 1]], 3, 2) == -1, "Test 2 Failed"
+    print("✓ All test cases passed!")
