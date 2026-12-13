@@ -216,7 +216,21 @@
 #    Guard against negative units (return 0 or raise/return None).
 #    Example: calc_bill(250) -> 100*5 + 100*7 + 50*10 = 1700
 
+# def calc_bill(units):
+#     if units <= 0:
+#         return 0
+#     if units <= 100:
+#         return units * 5 
 
+    
+#     if (units > 100) and (units <= 200):
+#         slab2_units = units-100
+#         return 500 + (slab2_units*7)
+#     if units > 200:
+#         slab3_units = units-200
+#         return 500 + 700 + (slab3_units*10) 
+
+# print(calc_bill(int(input("enter units: "))))
 
 
 
@@ -228,6 +242,27 @@
 #     "Quadrant I", "Quadrant II", "Quadrant III", or "Quadrant IV".
 #     Example: locate_point(0, 5) -> "Y-axis" | locate_point(-2, -3) -> "Quadrant III"
 
+def locate_point(x, y):
+    if x == 0 and y == 0:
+        return "Origin"
+    if y == 0:
+        return "X-axis"
+    if x == 0:
+        return "Y-axis"
+    if x > 0 and y > 0:
+        return "Quadrant I"
+    if x < 0 and y > 0:
+        return "Quadrant II"
+    if x < 0 and y < 0:
+        return "Quadrant III"
+    return "Quadrant IV"
+
+
+
+
+
+
+
 
 # ==============================================================================
 # SECTION 2: `while` Loops & Digit Manipulation (11 - 22)
@@ -238,6 +273,29 @@
 #     Write `count_digits(n)` that counts how many digits integer `n` has using a loop.
 #     Edge cases: `0` has 1 digit; negative numbers like `-456` have 3 digits.
 #     Example: count_digits(0) -> 1 | count_digits(-9081) -> 4
+
+def count_digits(n):
+    if n == 0:
+        return 1
+    num = abs(n)
+    digits = 0
+
+    while num > 0:
+        num //= 10
+        digit +=1
+
+    return digits 
+
+
+
+
+
+
+
+
+
+
+
 
 # 12. Sum and Product of Digits
 #     Write `digit_sum_and_product(n)` returning `(sum_of_digits, product_of_digits)`
