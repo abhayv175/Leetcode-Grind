@@ -167,6 +167,14 @@
 #    Example: format_duration(3665) -> "1h 1m 5s" | format_duration(45) -> "0h 0m 45s"
 
 
+# def format_duration(total_seconds):
+#     hours = total_seconds //3600
+#     remaining = total_seconds % 3600
+#     minutes = remaining // 60
+#     seconds = remaining % 60
+#     return f"{hours}h {minutes}m {seconds}s"
+
+# print((format_duration(3665)))
 
 
 
@@ -180,6 +188,26 @@
 #    "Vowel", "Consonant", "Digit", or "Special". Handle uppercase and lowercase letters.
 #    Example: classify_char('A') -> "Vowel" | classify_char('7') -> "Digit" | classify_char('#') -> "Special"
 
+# def classify_char(ch: str) -> str:
+#     if len(ch) != 1:
+#         raise ValueError("Expected a single character")
+
+#     if ch.isalpha() and ch.isascii():
+#         if ch.lower() in {"a", "e", "i", "o", "u"}:
+#             return "Vowel"
+#         return "Consonant"
+
+#     if ch.isdigit():
+#         return "Digit"
+
+#     return "Special"
+
+
+# print(classify_char(input("enter character: ")))
+
+
+
+
 # 9. Slab-Based Electricity Bill Calculator
 #    Write `calc_bill(units)` where:
 #      - First 100 units cost 5/unit
@@ -187,6 +215,13 @@
 #      - Any units above 200 cost 10/unit
 #    Guard against negative units (return 0 or raise/return None).
 #    Example: calc_bill(250) -> 100*5 + 100*7 + 50*10 = 1700
+
+
+
+
+
+
+
 
 # 10. 2D Coordinate Location Finder
 #     Write `locate_point(x, y)` returning "Origin", "X-axis", "Y-axis",
