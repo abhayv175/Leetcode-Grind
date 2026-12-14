@@ -1,6 +1,16 @@
 
 
 
+
+
+import sys
+
+small = 42
+big = 10**5000
+
+print(small.bit_length(), sys.getsizeof(small) , id(small))
+print(big.bit_length(), sys.getsizeof(big), id(small))
+
 # 1. length of the list 
 # 2. elements of a list in single line
 
@@ -274,17 +284,17 @@
 #     Edge cases: `0` has 1 digit; negative numbers like `-456` have 3 digits.
 #     Example: count_digits(0) -> 1 | count_digits(-9081) -> 4
 
-def count_digits(n):
-    if n == 0:
-        return 1
-    num = abs(n)
-    digits = 0
+# def count_digits(n):
+#     if n == 0:
+#         return 1
+#     num = abs(n)
+#     digits = 0
 
-    while num > 0:
-        num //= 10
-        digit +=1
+#     while num > 0:
+#         num //= 10
+#         digit +=1
 
-    return digits 
+#     return digits 
 
 
 
