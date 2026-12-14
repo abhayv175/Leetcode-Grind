@@ -242,20 +242,20 @@
 #     "Quadrant I", "Quadrant II", "Quadrant III", or "Quadrant IV".
 #     Example: locate_point(0, 5) -> "Y-axis" | locate_point(-2, -3) -> "Quadrant III"
 
-def locate_point(x, y):
-    if x == 0 and y == 0:
-        return "Origin"
-    if y == 0:
-        return "X-axis"
-    if x == 0:
-        return "Y-axis"
-    if x > 0 and y > 0:
-        return "Quadrant I"
-    if x < 0 and y > 0:
-        return "Quadrant II"
-    if x < 0 and y < 0:
-        return "Quadrant III"
-    return "Quadrant IV"
+# def locate_point(x, y):
+#     if x == 0 and y == 0:
+#         return "Origin"
+#     if y == 0:
+#         return "X-axis"
+#     if x == 0:
+#         return "Y-axis"
+#     if x > 0 and y > 0:
+#         return "Quadrant I"
+#     if x < 0 and y > 0:
+#         return "Quadrant II"
+#     if x < 0 and y < 0:
+#         return "Quadrant III"
+#     return "Quadrant IV"
 
 
 
