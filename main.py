@@ -3,13 +3,13 @@
 
 
 
-import sys
+# import sys
 
-small = 42
-big = 10**5000
+# small = 42
+# big = 10**5000
 
-print(small.bit_length(), sys.getsizeof(small) , id(small))
-print(big.bit_length(), sys.getsizeof(big), id(small))
+# print(small.bit_length(), sys.getsizeof(small) , id(small))
+# print(big.bit_length(), sys.getsizeof(big), id(small))
 
 # 1. length of the list 
 # 2. elements of a list in single line
