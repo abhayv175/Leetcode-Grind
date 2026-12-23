@@ -14,6 +14,29 @@
 # 1. length of the list 
 # 2. elements of a list in single line
 
+# List: Ordered, changeable, allows duplicates
+fruits = ["apple", "banana", "apple"]
+fruits.append("cherry")
+
+for i in range(len(fruits)):
+    print(fruits.pop(0))
+    print(fruits)
+
+
+
+
+# # Tuple: Ordered, unchangeable, allows duplicates
+# coordinates = (10.0, 20.5)
+
+# # Set: Unordered, unique items only
+# unique_ids = {101, 102, 101}  # Evaluates to {101, 102}
+
+# # Dictionary: Key-value pairs, unique keys
+# user = {"name": "Aarav", "role": "Admin"}
+# # print(user["role"])  # Output: Aarav
+
+
+
 
 
 
@@ -297,21 +320,27 @@
 #     return digits 
 
 
-
-
-
-
-
-
-
-
-
-
 # 12. Sum and Product of Digits
 #     Write `digit_sum_and_product(n)` returning `(sum_of_digits, product_of_digits)`
 #     for a non-negative integer `n` without converting `n` to a string.
 #     Edge case: For `n = 0`, return `(0, 0)`.
 #     Example: digit_sum_and_product(234) -> (9, 24)
+
+# def digit_sum_and_product(n):
+#     if n < 0:
+#         raise ValueError("NEGATIVE MT DAAL GANDU")
+#     if n == 0:
+#         return (0,0)
+
+#     total_sum = 0
+#     total_product = 1
+
+#     if n > 0:
+        
+
+
+
+
 
 # 13. Smallest and Largest Digit in an Integer
 #     Write `min_max_digit(n)` returning `(min_digit, max_digit)` of integer `n`.
