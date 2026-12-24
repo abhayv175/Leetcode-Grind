@@ -408,20 +408,20 @@
 #     Example: is_palindrome_number(1221) -> True | is_palindrome_number(10) -> False
 
 
-def is_palindrome_number(n):
-    if n < 11:
-        raise ValueError("httt")
-    
-    res = 0
-    while n > 0:
-        digit = n % 10
-        res = res*10 + digit
-        n //= 10
+# def is_palindrome_number(n):
+#     if n < 0:
+#         return False
 
-    print(res)
-    return True if res == n else False
+#     original = n
+#     res = 0
+#     while n > 0:
+#         digit = n % 10
+#         res = res * 10 + digit
+#         n //= 10
 
-print(is_palindrome_number(int(1221)))
+#     return res == original
+
+# print(is_palindrome_number(1221))
 
     
 
@@ -429,6 +429,33 @@ print(is_palindrome_number(int(1221)))
 #     Write `is_armstrong(n)` returning True if the sum of each digit raised to the power
 #     of total digits equals `n`.
 #     Example: 153 -> 1^3 + 5^3 + 3^3 = 153 (True) | 9474 -> 9^4 + 4^4 + 7^4 + 4^4 = 9474 (True)
+
+def is_armstrong(n):
+    if n < 0:
+        return False
+    if n == 0:
+        return True
+
+    
+    num = n
+    total_sum = 0
+    total_digits = 0
+    while num > 0:
+        total_digits +=1
+        num //= 10
+
+    
+    num = n
+    while num > 0:
+        total_sum = total_sum + (num%10)**total_digits
+        num//= 10
+    return n == total_sum
+
+
+ 
+
+
+
 
 # 17. Strong Number Check (Using a Factorial Helper)
 #     Write a helper `fact(d)` and use it inside `is_strong(n)`: a number is Strong
