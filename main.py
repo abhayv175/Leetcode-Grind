@@ -14,13 +14,13 @@
 # 1. length of the list 
 # 2. elements of a list in single line
 
-# List: Ordered, changeable, allows duplicates
-fruits = ["apple", "banana", "apple"]
-fruits.append("cherry")
+# # List: Ordered, changeable, allows duplicates
+# fruits = ["apple", "banana", "apple"]
+# fruits.append("cherry")
 
-for i in range(len(fruits)):
-    print(fruits.pop(0))
-    print(fruits)
+# for i in range(len(fruits)):
+#     print(fruits.pop(0))
+#     print(fruits)
 
 
 
@@ -326,17 +326,23 @@ for i in range(len(fruits)):
 #     Edge case: For `n = 0`, return `(0, 0)`.
 #     Example: digit_sum_and_product(234) -> (9, 24)
 
-# def digit_sum_and_product(n):
-#     if n < 0:
-#         raise ValueError("NEGATIVE MT DAAL GANDU")
-#     if n == 0:
-#         return (0,0)
+def digit_sum_and_product(n):
+    if n < 0:
+        raise ValueError("NEGATIVE MT DAAL GANDU")
+    if n == 0:
+        return (0,0)
 
-#     total_sum = 0
-#     total_product = 1
+    total_sum = 0
+    total_product = 1
 
-#     if n > 0:
+    while n > 0:
+        total_sum = total_sum + (n % 10)
+        total_product = total_product * (n % 10)
+        n = n // 10
+    return total_sum, total_product
         
+print(digit_sum_and_product(234))
+
 
 
 
