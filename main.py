@@ -326,22 +326,22 @@
 #     Edge case: For `n = 0`, return `(0, 0)`.
 #     Example: digit_sum_and_product(234) -> (9, 24)
 
-def digit_sum_and_product(n):
-    if n < 0:
-        raise ValueError("NEGATIVE MT DAAL GANDU")
-    if n == 0:
-        return (0,0)
+# def digit_sum_and_product(n):
+#     if n < 0:
+#         raise ValueError("NEGATIVE MT DAAL GANDU")
+#     if n == 0:
+#         return (0,0)
 
-    total_sum = 0
-    total_product = 1
+#     total_sum = 0
+#     total_product = 1
 
-    while n > 0:
-        total_sum = total_sum + (n % 10)
-        total_product = total_product * (n % 10)
-        n = n // 10
-    return total_sum, total_product
+#     while n > 0:
+#         total_sum = total_sum + (n % 10)
+#         total_product = total_product * (n % 10)
+#         n = n // 10
+#     return total_sum, total_product
         
-print(digit_sum_and_product(234))
+# print(digit_sum_and_product(234))
 
 
 
@@ -352,6 +352,32 @@ print(digit_sum_and_product(234))
 #     Write `min_max_digit(n)` returning `(min_digit, max_digit)` of integer `n`.
 #     Hint: Take `abs(n)` first, handle `n == 0` -> `(0, 0)`, and peel digits with `% 10`.
 #     Example: min_max_digit(58291) -> (1, 9) | min_max_digit(777) -> (7, 7)
+
+def min_max_digit(n):
+    num = abs(n)
+    if num == 0:
+        return (0, 0)
+
+    min_digit = 9
+    max_digit = 0
+
+    while num > 0:
+        digit = num % 10
+        if digit < min_digit:
+            min_digit = digit
+        if digit > max_digit:
+            max_digit = digit
+        num //= 10
+
+    return (min_digit, max_digit)
+
+
+print(min_max_digit(58291))  # (1, 9)
+print(min_max_digit(777))    # (7, 7)
+print(min_max_digit(-405))   # (0, 5)
+print(min_max_digit(0))      # (0, 0)
+
+
 
 # 14. Reverse an Integer Mathematically (No Strings)
 #     Write `reverse_int(n)` that reverses the digits of `n` using math (`res = res * 10 + d`).
