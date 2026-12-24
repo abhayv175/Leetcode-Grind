@@ -353,29 +353,26 @@
 #     Hint: Take `abs(n)` first, handle `n == 0` -> `(0, 0)`, and peel digits with `% 10`.
 #     Example: min_max_digit(58291) -> (1, 9) | min_max_digit(777) -> (7, 7)
 
-def min_max_digit(n):
-    num = abs(n)
-    if num == 0:
-        return (0, 0)
+# def min_max_digit(n):
+#     num = abs(n)
+#     if num == 0:
+#         return (0, 0)
 
-    min_digit = 9
-    max_digit = 0
+#     min_digit = 9
+#     max_digit = 0
 
-    while num > 0:
-        digit = num % 10
-        if digit < min_digit:
-            min_digit = digit
-        if digit > max_digit:
-            max_digit = digit
-        num //= 10
+#     while num > 0:
+#         digit = num % 10
+#         if digit < min_digit:
+#             min_digit = digit
+#         if digit > max_digit:
+#             max_digit = digit
+#         num //= 10
 
-    return (min_digit, max_digit)
+#     return (min_digit, max_digit)
 
 
-print(min_max_digit(58291))  # (1, 9)
-print(min_max_digit(777))    # (7, 7)
-print(min_max_digit(-405))   # (0, 5)
-print(min_max_digit(0))      # (0, 0)
+# print(min_max_digit(58291))  
 
 
 
@@ -384,10 +381,49 @@ print(min_max_digit(0))      # (0, 0)
 #     Preserve the sign for negative integers; trailing zeros naturally drop.
 #     Example: reverse_int(1234) -> 4321 | reverse_int(1200) -> 21 | reverse_int(-405) -> -504
 
+
+
+# def reverse_int(n):
+#     sign = -1 if n < 0 else 1
+#     num = abs(n)
+#     res = 0
+
+#     while num > 0:
+#         digit = num % 10
+#         res = res * 10 + digit
+#         num //= 10
+
+#     return sign * res
+
+
+# print(reverse_int(1234))  # 4321
+
+
+
+
+
 # 15. Palindrome Number Check (No Strings)
 #     Write `is_palindrome_number(n)` returning True if `n` reads the same forward and backward.
 #     Rule: Negative numbers are NOT palindromes (`-121` reversed is `121-`).
 #     Example: is_palindrome_number(1221) -> True | is_palindrome_number(10) -> False
+
+
+def is_palindrome_number(n):
+    if n < 11:
+        raise ValueError("httt")
+    
+    res = 0
+    while n > 0:
+        digit = n % 10
+        res = res*10 + digit
+        n //= 10
+
+    print(res)
+    return True if res == n else False
+
+print(is_palindrome_number(int(1221)))
+
+    
 
 # 16. Armstrong (Narcissistic) Number Check
 #     Write `is_armstrong(n)` returning True if the sum of each digit raised to the power
